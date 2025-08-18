@@ -37,7 +37,7 @@ const Header = () => {
         <span>Discover, Learn, Thrive: Dive into our Library!</span>
         <div>
           <BiPhoneCall />
-          <span>0983398452</span>
+          <span>0983390452</span>
           <AiOutlineMail />
           <span>lib@gmail.com</span>
         </div>
